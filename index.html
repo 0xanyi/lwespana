@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Loveworld Espana - Transmisión en vivo 24/7">
+    <meta name="theme-color" content="#0a0a0a">
+    <title>Loveworld Espana - En Vivo</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- HLS.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <h1>Loveworld Espana</h1>
+            </div>
+            <p class="tagline">Transmisión en vivo 24/7</p>
+        </header>
+
+        <!-- Video Player -->
+        <main class="player-wrapper">
+            <div class="video-container">
+                <video id="video-player" controls playsinline>
+                    <p>Tu navegador no soporta la reproducción de video.</p>
+                </video>
+                
+                <!-- Loading Spinner -->
+                <div id="loading" class="loading">
+                    <div class="spinner"></div>
+                    <p>Cargando transmisión...</p>
+                </div>
+                
+                <!-- Error Message -->
+                <div id="error-message" class="error-message hidden">
+                    <div class="error-icon">⚠️</div>
+                    <h3>Transmisión no disponible</h3>
+                    <p>La transmisión en vivo no está disponible en este momento. Por favor, intenta de nuevo más tarde.</p>
+                    <button id="retry-btn" class="retry-btn">Reintentar</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Loveworld Espana. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
